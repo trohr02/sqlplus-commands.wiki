@@ -26,18 +26,18 @@ In this case the script lists tables (objects) in the **current schema** (here i
 
 ## List of scripts
 
-- [login.sql](loginsql) - login script
+- [login.sql](#loginsql) - login script
 - lsmv.sql  - list materialized views
 - lsobj.sql  - list all schema objects
 - lspkg.sql  - list PL/SQL packages
 - lssyn.sql  - list synonyms
-- [lstab.sql](lstabsql)  - list tables
+- [lstab.sql](#lstabsql)  - list tables
 - lstrg.sql  - list triggers
 - lsu.sql  - list users/schemas
 - lsv.sql  - list views
 - mysysprivs.sql  - display system privileges of the current user
 - mytabprivs.sql  - display table privileges of the current user
-- [owner.sql](ownersql)  - changes current schema
+- [owner.sql](#ownersql)  - changes current schema
 - tcc.sql  - display constraints and constraint columns of a given table
 - tfk.sql  - display foreign keys of a given table
 - tic.sql  - display indices and index columns of a given table
