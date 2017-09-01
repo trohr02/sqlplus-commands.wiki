@@ -10,18 +10,19 @@ system@XE SYSTEM> @lstab <schema> <object>
 Look at the code snippet above. 
 You are logger on to Oracle instance "XE" as a user "system" and you current schema is "SYSTEM".
 You don't need to include .sql suffix.
+Most of the scripts accept one or two parameters.
 
-Most of the scripts accept one or two parameters:
+Invocation with two parameters:
 - \<schema>  is schema name
 - \<object>  is any object name, e.i. table name, trigger name ..
-You can use SQL wildcards in name - characters % and _
+You can use **SQL wildcards** in name - characters **%** and **\_**
 
 Invocation with one parameter:
 ```
 system@XE SYSTEM> @lstab <object>
 ```
 
-In this case the script lists tables (objects) in the current schema (here it is SYSTEM).
+In this case the script lists tables (objects) in the **current schema** (here it is SYSTEM).
 
 ## List of scripts
 
@@ -54,8 +55,8 @@ This login script is called automatically when you log on to the Oracle instance
 Lists tables with a specified name pattern and located in a specific schema or in the current schema.
 Invocation:
 ```
-system@XE SYSTEM> @lstab <schema> <table>  
-system@XE SYSTEM> @lstab <object>
+system@XE SYSTEM> @lstab <schema> <table>       -- lists specified tables in specified schemas
+system@XE SYSTEM> @lstab <table>                -- lists specified tables in the current schema
 system@XE SYSTEM> @lstab                        -- lists all tables in the current schema
 ```
 
