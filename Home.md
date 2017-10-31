@@ -1,11 +1,11 @@
 # Documentation
 
 Use the scripts to display information from data dictionary and navigate around in a similar way like in linux shell.
-You must place "login.sql" in the current working directory when starting sqlplus. Alternatively, you may run login.sql first before calling any other script.
+You must place all the scripts in the current working directory when starting sqlplus. Alternatively, you may run login.sql first before calling any other script.
 
 ## Script invocation
 ```
-system@XE SYSTEM> @lstab <schema> <object>
+system@XE SYSTEM> @lstab <schema> <table>
 ```
 Look at the code snippet above. 
 You are logger on to Oracle instance "XE" as a user "system" and you current schema is "SYSTEM".
@@ -13,16 +13,24 @@ You don't need to include .sql suffix.
 Most of the scripts accept one or two parameters.
 
 Invocation with two parameters:
-- \<schema>  is schema name
-- \<object>  is any object name, e.i. table name, trigger name ..
+- \<schema>  is a schema name
+- \<table>  is a table name
 You can use **SQL wildcards** in name - characters **%** and **\_**
 
 Invocation with one parameter:
 ```
-system@XE SYSTEM> @lstab <object>
+system@XE SYSTEM> @lstab <table>
 ```
-
 In this case the script lists tables (objects) in the **current schema** (here it is SYSTEM).
+
+## login.sql
+
+When SQL\*Plus starts or connects to a database it looks for login.sql script in its current working directory (CWD).
+SQL*Plus then runs login.sql which sets up your Oracle session. 
+
+If you usually start SQL\*Plus using a windows shortcut, the CWD is the "Start in" entry in shortcut properties.
+
+login.sql must be executed before any other scripts.
 
 ## List of scripts
 
